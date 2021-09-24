@@ -1,0 +1,287 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 知识回顾
+  
+  脚标: true
+  
+  内容:
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ###Part1 如何描述过往工作经历
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/wlVFTnQRuU46Djzx5pfWF.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 我们可以用**STAR法则**，来跟面试官清晰地描述过往的工作经历。                      
+            对齐: 居左
+        - 换行:            
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/ocpDcSpjfuMnlQzLFGVhi.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/A4DKZCokcm-zzsO6pEJHa.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/XVakdhTgtQIYR7Xnnd2XC.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 当你用STAR法则梳理完经历后，记得还要写好**逐字稿**，帮助你在面试时更加从容。         
+            对齐: 居左
+        - 换行:
+          
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/S-ncr3t5897NvXaZNU4Yb.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+              ###Part2 如何让面试官眼前一亮
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/5qqRBqRCo0JNUw_WvgOuD.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 面试的进阶技巧：**了解你的意向公司和岗位。**
+            对齐: 居左
+        - 换行:     
+
+        - 文本:
+            内容: 只有当你深入了解公司和岗位，并**形成自己的理解**的时候，才能让面试官觉得，你才是最适合的那个人。
+            对齐: 居左
+        - 换行:     
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/E-X3OlZOoohBaWYrCjlom.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/A4b-4Xlu6NKEtYg1fAFz3.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ###Part3 8大常见面试问题拆解
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/3f15PMjr8NsdGBhqP9FBI.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+        - 换行:    
+
+        - 文本:
+            内容: |
+              ####1）自我介绍
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/MTzTIHxNnUIvUkqnqPXpb.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/hrEEvw-IUC-jzYDZObjEo.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+        - 换行:    
+
+        - 文本:
+            内容: |
+              ####2）你为什么要来这个公司？
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/XWnQrshLq50CDVQ5vDkuI.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/y_EV4En4T7iQcWjRuqTQ1.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+        - 换行:    
+
+        - 文本:
+            内容: |
+              ####3）你为什么能够胜任这份工作？
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/GFngCRFjt38jJCs82fil3.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/N2_Qd5t4a5Ob1-kixSBmp.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+        - 换行:    
+
+        - 文本:
+            内容: |
+              ####4）你的优点是什么？
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/uRUQNzvIBwOD4VSwqEzrm.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/EXmSEZaxClUV_lw0oddWx.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+        - 换行:    
+
+    - 故事:
+        - 文本:
+            内容: |
+              ####5）你的缺点是什么？
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/rnt3_h_BpDCvWjB1efDWn.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/jIsoTgfLulNZbsw7tBGX-.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+        - 换行:    
+
+        - 文本:
+            内容: |
+              ####6）你为什么要离职？
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/hj_1yYz-GIaFSgCJUU3fO.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/bs_PJeqeIXwoM2T4Vrzlo.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+        - 换行:    
+
+        - 文本:
+            内容: |
+              ####7）你还有什么问题要问我？
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/UjWsu2pAYorl808Famood.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/vhQ2a58MyWGdxvGXIGO58.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/m4aOkE3RmwA6DOcVCJyEF.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/LrgoI4Gy5oWLwxmkn7lyC.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+        - 换行:    
+          
+        - 文本:
+            内容: |
+              ####8）开放式情景问题
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/4PRL6hjt4KR7bPKJxtVDQ.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 换行:
+
+
+
+
+
+
+
+    - 调用: 目录
