@@ -1,27 +1,4 @@
-$schema: Dialog
 
-对话:
-  标题: Part2 如何让面试官眼前一亮
-  大纲列表:
-    - 标题: Part2 如何让面试官眼前一亮
-      等级: 1
-    - 标题: 2.1 熟悉意向公司和岗位
-      等级: 2
-    - 标题: 总结
-      等级: 1
-      
-      
-  人物列表:
-    - 姓名: 小哈哥
-      地址: https://static.cleword.cn/uploads/89ffb262/45cX9f4sdEs4xgbORwAC1.png
-      
-    - 姓名: 我
-      方向: right
-      地址: https://static.cleword.cn/uploads/89ffb262/8c9II5FyuI5vSe2DkbmbU.png
-
-
-
-  内容:
 
     - 大纲:
         标题: Part2 如何让面试官眼前一亮
@@ -115,9 +92,3 @@ $schema: Dialog
             说:
             - 没关系，那我再为你拆解一下**8大常见面试问题的回答思路**，这样回答绝对不会踩坑！
 
-
-    - 图片:
-        地址: https://static.cleword.cn/uploads/89ffb262/ING35MmU-I8D1mnNGMCHD.JPG
-
-
-    - 调用: 目录
